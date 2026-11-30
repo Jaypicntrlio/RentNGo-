@@ -526,3 +526,8 @@ RentNGo/
 ├── backups/                          # Backups made with Backup (created when needed, not in Git)
 └── images/                           # Vehicle photos and images/profiles/ (profile pictures)
 ```
+
+
+![Project Screenshot](images/screenshot.png)
+
+
